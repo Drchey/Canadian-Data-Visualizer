@@ -23,7 +23,7 @@ The goal is to make government data more accessible, visual, and actionable for 
 All data used in this project is retrieved from:
 
 🇨🇦 Government of Canada Open Data Portal
-[Google](https://open.canada.ca/en/open-data)
+[Canada Open Data](https://open.canada.ca/en/open-data)
 
 #### Example dataset used:
 
