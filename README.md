@@ -23,7 +23,7 @@ The goal is to make government data more accessible, visual, and actionable for 
 All data used in this project is retrieved from:
 
 🇨🇦 Government of Canada Open Data Portal
-[Canada Open Data](https://open.canada.ca/en/open-data)
+[Canada Government Open Data](https://open.canada.ca/en/open-data)
 
 #### Example dataset used:
 
@@ -33,12 +33,12 @@ Public service and demographic data
 
 
 #### 🛠️ Tech Stack
-React.js
-Tailwind CSS
-JavaScript (ES6+)
-React Router
-Recharts / Chart.js (for visualization)
-REST APIs (Government Open Data)
+- React.js
+- TypeScript
+- Tailwind CSS
+- React Router
+- Recharts / D3Js / Chart.js (for visualization)
+- REST APIs (Government Open Data)
 
 
 
