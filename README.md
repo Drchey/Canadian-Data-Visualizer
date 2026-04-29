@@ -1,73 +1,81 @@
-# React + TypeScript + Vite
+## 📊 Canadian Data Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern web application that transforms Canadian Government Open Data into interactive, easy-to-understand visual dashboards and insights.
 
-Currently, two official plugins are available:
+#### 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a data visualization platform built using open datasets from the Government of Canada. It allows users to explore complex public data through interactive charts, categorized dashboards, and clean UI components.
 
-## React Compiler
+The goal is to make government data more accessible, visual, and actionable for everyone.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+#### ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Interactive data visualizations (charts & dashboards)
+2. Multi-category dataset exploration
+3. Search and filter datasets
+4. Fast and responsive UI
+5. Fully responsive design (mobile-friendly)
+6. Uses real Canadian Open Government datasets
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+#### 🧠 Data Sources
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+All data used in this project is retrieved from:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+🇨🇦 Government of Canada Open Data Portal
+[Google](https://open.canada.ca/en/open-data)
+
+#### Example dataset used:
+
+Infrastructure Project Listings API
+Economic indicators datasets
+Public service and demographic data
+
+
+#### 🛠️ Tech Stack
+React.js
+Tailwind CSS
+JavaScript (ES6+)
+React Router
+Recharts / Chart.js (for visualization)
+REST APIs (Government Open Data)
+
+
+
+#### Installation 
+
+```bash
+git clone https://github.com/Drchey/Canadian-Data-Visualizer.git
+cd Canadian-Data-Visualizer
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+#### 🎯 Purpose of the Project
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+This project was built to demonstrate:
+- Working with real-world government datasets
+- Data transformation and visualization skills
+- Modern frontend architecture (React + Tailwind)
+- UI/UX design for analytical dashboards
+
+
+#### 📌 Future Improvements
+
+- 🌍 Map-based visualizations
+- 📈 Advanced filtering and analytics
+- 📊 More dataset integrations (real-time APIs)
+
+
+#### 👨‍💻 Author
+
+**Michael Richey**  
+Frontend Developer | Full Stack Enthusiast  
+GitHub: https://github.com/Drchey
+
+
+##### ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
